@@ -1,0 +1,6 @@
+{
+  "name": "Loyalty Generator",
+  "description": "A secret loyalty generator inspired by A War of Whispers, supporting multiple custom shuffle methods and private reveal flows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
