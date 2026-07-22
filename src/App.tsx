@@ -662,8 +662,9 @@ export default function App() {
       </main>
 
       {/* FOOTER */}
-      <footer className="border-t border-zinc-900/80 py-4 mt-auto text-center text-[11px] text-zinc-600 bg-zinc-950/40">
+      <footer className="border-t border-zinc-900/80 py-4 mt-auto text-center text-[11px] text-zinc-600 bg-zinc-950/40 space-y-1">
         <p>© 2026 Companion App • Designed with meticulous care for A War of Whispers tabletop players.</p>
+        <p>This site uses <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" className="underline hover:text-zinc-400 transition-colors">Google Analytics</a> to measure basic site usage.</p>
       </footer>
     </div>
   );
