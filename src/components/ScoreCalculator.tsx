@@ -114,6 +114,9 @@ export const ScoreCalculator: React.FC<ScoreCalculatorProps> = ({
   // Local state for editing players
   const [editingFactionId, setEditingFactionId] = useState<FactionId | null>(null);
   const [selectedSwapSlot, setSelectedSwapSlot] = useState<LoyaltyId | null>(null);
+  const [openMobilePlayer, setOpenMobilePlayer] = useState<FactionId | null>(
+    gameInstance.allocations[0]?.factionId || null
+  );
   const [expandedBreakdown, setExpandedBreakdown] = useState<Record<FactionId, boolean>>({
     raven: false,
     rat: false,
